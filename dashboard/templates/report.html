@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PhishGuard | Analyst Reports</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                PG
+            </div>
+
+            <div>
+                <h1>PHISHGUARD</h1>
+                <span>SOC ANALYTICS</span>
+            </div>
+
+        </div>
+
+
+        <nav>
+
+            <div class="nav-title">
+                OPERATIONS
+            </div>
+
+            <a
+                href="{{ url_for('dashboard') }}"
+                class="nav-link"
+            >
+                <span>▣</span>
+                Dashboard
+            </a>
+
+
+            <div class="nav-title">
+                CASE MANAGEMENT
+            </div>
+
+            <a
+                href="{{ url_for('reports') }}"
+                class="nav-link active"
+            >
+                <span>▤</span>
+                Analyst Reports
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-footer">
+
+            <div class="system-online">
+
+                <span class="online-dot"></span>
+
+                <div>
+                    <strong>Analyzer Online</strong>
+                    <small>System operational</small>
+                </div>
+
+            </div>
+
+            <p>PHISHGUARD v1.0</p>
+
+        </div>
+
+    </aside>
+
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div>
+
+                <span class="eyebrow">
+                    SECURITY OPERATIONS CENTER
+                </span>
+
+                <h2>
+                    Analyst Reports
+                </h2>
+
+            </div>
+
+        </header>
+
+
+        <section class="content">
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            CASE MANAGEMENT
+                        </span>
+
+                        <h3>
+                            Saved Investigation Reports
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                {% if reports %}
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>REPORT</th>
+                                <th>RISK</th>
+                                <th>SEVERITY</th>
+                                <th>VERDICT</th>
+                                <th>MODIFIED</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                        {% for report in reports %}
+
+                            <tr>
+
+                                <td>
+                                    <span class="case-id">
+                                        {{ report.name }}
+                                    </span>
+                                </td>
+
+                                <td>
+                                    {{ report.data.risk.risk_score }}/100
+                                </td>
+
+                                <td>
+                                    {{ report.data.risk.severity }}
+                                </td>
+
+                                <td>
+                                    {{ report.data.risk.verdict }}
+                                </td>
+
+                                <td>
+                                    {{ report.modified }}
+                                </td>
+
+                            </tr>
+
+                        {% endfor %}
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                {% else %}
+
+                <div class="empty-state">
+
+                    <strong>
+                        No analyst reports
+                    </strong>
+
+                    <p>
+                        Investigation reports will appear here
+                        after email analysis.
+                    </p>
+
+                </div>
+
+                {% endif %}
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>

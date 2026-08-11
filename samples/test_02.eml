@@ -1,0 +1,26 @@
+From: Microsoft Security <security@micr0soft-security.com>
+To: employee@example.com
+Reply-To: account-recovery@secure-verification-login.com
+Subject: URGENT: Your Microsoft Account Will Be Suspended
+Date: Tue, 11 Aug 2026 08:20:00 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear User,
+
+We detected unusual activity on your Microsoft account.
+
+Your account will be permanently suspended within 24 hours unless you
+complete the security verification immediately.
+
+Please verify your account using the secure verification link below:
+
+http://192.168.1.100/login/verify-account?user=employee@example.com
+
+You must confirm your password and account information to prevent
+account suspension.
+
+If you do not complete this verification, your account access may be
+restricted.
+
+Microsoft Security Team

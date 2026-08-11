@@ -1,0 +1,406 @@
+Delivered-To: poojagangodawila@gmail.com
+Received: by 2002:a17:902:f985:b0:2ca:a220:ea54 with SMTP id ky5csp334plb;
+        Tue, 11 Aug 2026 02:42:45 -0700 (PDT)
+X-Received: by 2002:ac8:5894:0:b0:517:6fc2:4760 with SMTP id d75a77b69052e-52d59505f15mr10486511cf.9.1786441365161;
+        Tue, 11 Aug 2026 02:42:45 -0700 (PDT)
+ARC-Seal: i=2; a=rsa-sha256; t=1786441365; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=JMmEctZgTtrGtn3HddiMrJvyMb1A7exzyYEV/YkKWcpU/JZ5bcwfBEOyUhpDbTeKBl
+         6myk4toWge5qC7xRAQ5beIfGcbfLpwSCR7R7ACcq1nJBFmrU4oyHsLbOuOrtgHSILagF
+         W+iDZyDxRdDW/u4PNP0iZbIYV+Or78PJNRXapmZYTUbZ/oXi/oYyNWkvj128DeSzyr51
+         Eg2XVqOVVxTimXCmNRo5oNTfqivncD0hWod7f9/v7WLhS9ujHoOGt0JZ5gSG4ZWxNHJD
+         CVkXF4ymg7INHRPu3zvj8wkxW1mSScszxfMeGuojZt1YgZ6FRQ4WDeA7mTErJQ0ExiOb
+         uEiQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=BnsPhnbhQN24/R7xTMC5y/p9YkFvcDVMZ2BpqzErwuw=;
+        fh=p8nAXSZgLF2wq5j+kucDeFB8M0XzTvJ1xt3PC47Pds0=;
+        b=B2ysWoHvV6PxZUkEMi6lKxDlwcleOtvNm15Lq5OjkclN1J+iSLS8n2rp5Cf9W1xTv3
+         R7iRg1ne4CPm6c9kZCakCVdS7+2bd0CxsvPq9HCLEkpyZc6McXIugL2F7FVzS1umeSpM
+         0ziWYBF28ihVOtMNAVovWiavGlafqPztEyxGoEhjEKx3xQI2blCOwCGpWU2rMoIcFBtT
+         CwAGjsyCg2p1Cy+DsutaAAdrQ9lZ99YTzjmU3PwSiG9tqy2d97BMYvaPMyHDse8NuCSu
+         1PHSufymisWEFr87o1tgAwkxCxFOB+jpbvk+YWpwNu2IK1TeRQ0aa4l7Gmiu5R1+KjeU
+         YoeQ==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=UaJkKJkS;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of ajgangasara123@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=ajgangasara123@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <ajgangasara123@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id d75a77b69052e-52d50671138sor6655201cf.3.2026.08.11.02.42.45
+        for <poojagangodawila@gmail.com>
+        (Google Transport Security);
+        Tue, 11 Aug 2026 02:42:45 -0700 (PDT)
+Received-SPF: pass (google.com: domain of ajgangasara123@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=UaJkKJkS;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of ajgangasara123@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=ajgangasara123@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1786441365; cv=none;
+        d=google.com; s=arc-20260327;
+        b=AR/N5TP9zcHr6bCouuGVTXkCK4bO+ZprpsuMNswCGi8Rbv/6qHOQfgWEShhVH1ersa
+         rn3v7Hl4c46lT0xCqNiD7szy5eFApRQzQlqASGlwAbHShNsUMv25XJY0z5zXzIO72X53
+         QaNCpEc3TA5DsBVzVImz/OcIl0bAgmr0iIGYYhqiLAK7FP+pgyVVWcHv6s1da0jFpQqL
+         N/hDUBb53g4wSd2yFsf8iTJbigMdmn+wlGRn6yo282+9zV8IQ13PpZkNZeBvVRFy9R5F
+         AGwkW8byYc1kiYoBGJR//j1j156+2v1bAfqSVM/8D8o+zvB5HrpWUTkQsMFR9IIgbsLs
+         bWWQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=BnsPhnbhQN24/R7xTMC5y/p9YkFvcDVMZ2BpqzErwuw=;
+        fh=p8nAXSZgLF2wq5j+kucDeFB8M0XzTvJ1xt3PC47Pds0=;
+        b=N5S8DNRnAyaXxUtArFwsNEFT7QcTJLV104ZVGDMbKnfijRHFZ6qxGnK3LdEzOT+7gR
+         12csZehF5XiK7lYdimc+TzPnqKkNVaVKfPhYkNETG5FIiK+S+IC/o/3kXMWLR+NTKGOL
+         UgxACoBiMtgblPABAyXqZ7IysoF1U6SjntHDFgJ6V7vFyGQNkvuERs2l3Zo1DF1eZhx7
+         0nMlqCLm5NRSxlRDiYwLzTFLGijHXhWRb2wI4Je0WM4+/izwuqpND2pxHLnXLSi/Iz6H
+         U3tLEKFkFXzPAcBBwxPcb8N+Q9cnropQgzJre1EkQofZGD6le93gxCWTSCUVL73uqU6a
+         nszg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20251104; t=1786441365; x=1787046165; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=BnsPhnbhQN24/R7xTMC5y/p9YkFvcDVMZ2BpqzErwuw=;
+        b=UaJkKJkSaBv76y/MMrnEMwYej4q1x1sge5elNnFsKHjqctcq+oUENT7SKltYxzGQlP
+         9PrIxZDTW7jQm6UqylfqDhkk28RCvObgUN95HJ0m5Uke5EmywI/UkVWih9+4vEAc9YU9
+         MM707JhgXKa1nlYBOf5muPUNcMcXn5ZgSh/wjEKYuUk7H1wsKPw8xD0bpMgZ7sU4yGhM
+         rDjG/JHvmwUlVxmul2SG7vokDNHhNh4hGZvL4mgE/WGRyXPAiZWwGx0LvyHG2HPUwf96
+         L9AMC67AHURP9EOtRP7TlLvVhVqPRqNv0zEBAd4/vbQnbnUi5LeBCCibLwaOrr2WeSW6
+         GYZA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1786441365; x=1787046165;
+        h=content-type:to:subject:message-id:date:from:in-reply-to:references
+         :mime-version:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=BnsPhnbhQN24/R7xTMC5y/p9YkFvcDVMZ2BpqzErwuw=;
+        b=p1u7KqNNRwi6R775GQxrHHM4XS56PBqH6lyVi3106yZpQVwDwryo7A+Xk03AVBltnC
+         fLjC5ma564QUcM/W9eiOKfIbSzQpv7JdObaZnUjH2Jagu5Als/WJa/eAbkcRu6olPqdi
+         f2VOnegKX2ocT5PtHANMVuneeRBcKdQkdlcjQuiMVDYuVnVwLcjW3YvcuFGGiKHmEAJE
+         HgOwxxe7aWMPGAVdMO3rkeaX2iC8ntS36iddf3qeDF+rdetIK8SWseir3p5ggdHcCm99
+         DO5U8vnMk8w0RFHrU+ajbkKb8T2IAfmvtOjg+6oanAZVVy7t0pVcWTSc13N/x7VcVQfp
+         bxVw==
+X-Gm-Message-State: AOJu0YyOnI9/omjxsYKyXG2AcFdreNleAtJYtdntZEQeX8EmufcRKJw1
+	k9NY+M62FihNZrswEyaUTa7YG4R4SZdSxCbdozy35Fyzb/4MMzlHO47divQw5NuKq8rRRMWbAxl
+	cy3oTNf1TteJ9eJB/60hXZyHl7jlWEMTfgQ==
+X-Gm-Gg: AR+sD102iGW/VPYa9ln8h9JeEbbOJyfNMSfbqEko38nz2vGCdPxgH7JyF5CyYjk+A0C
+	qxSVo+/gq1OodKKPGBpKAS1e/b4BD80WDqAmZ48EJlNxSbMdftqk7+Bh6e8JOaSDwVW4nE/YVgl
+	SfJL4AxvhpU0OKEkEK+RLhebf3FfiYj5AlFmz6dR9O5fgqrDkD9HB2SMRs43HTh1MlpkVBYlQT2
+	6/Xh9bm8IMAf5SwcDyxqV/lGqOv0oWHmd3jnDv84Cp53o6PCr6by1NmWsXmE2ao8kLgjvFOmQ+7
+	gXH5bpbDJwnZuvrRMkQYSAaY9OQKLb5t7Q5fgOfMLzMuSdCNo6r96uLKfNqog8MQr7IC78uyLVN
+	r
+X-Received: by 2002:a05:622a:17c7:b0:517:c65c:4987 with SMTP id
+ d75a77b69052e-52d597ca686mr11846531cf.22.1786441364641; Tue, 11 Aug 2026
+ 02:42:44 -0700 (PDT)
+MIME-Version: 1.0
+References: <0106019fcbb2b268-a73b557d-c09b-49ac-90b6-e33a3de96203-000000@ap-northeast-1.amazonses.com>
+In-Reply-To: <0106019fcbb2b268-a73b557d-c09b-49ac-90b6-e33a3de96203-000000@ap-northeast-1.amazonses.com>
+From: Ajitha Gangasara <ajgangasara123@gmail.com>
+Date: Tue, 11 Aug 2026 15:12:29 +0530
+X-Gm-Features: AUfX_mzd0XxYUSH8SiyUoiAnGbo3kWjOV0AxrFMDE9hXf1AhK0WqhldRdi5cEGM
+Message-ID: <CAEhKDR-xSvV1+BsCn_ZODCLkZr36LVdQOvH0yi1ODGZ3O9cZZg@mail.gmail.com>
+Subject: Fwd: 15,000 USD game jam, live on Combos
+To: poojagangodawila@gmail.com
+Content-Type: multipart/alternative; boundary="000000000000f39d7f0658c24ad6"
+
+--000000000000f39d7f0658c24ad6
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+---------- Forwarded message ---------
+From: Combos <support@combos.converge.ai>
+Date: Tue, Aug 4, 2026 at 2:09=E2=80=AFPM
+Subject: 15,000 USD game jam, live on Combos
+To: <ajgangasara123@gmail.com>
+
+
+Two weeks to build. The top 10 games go playable on the floor at gamescom
+2026.
+
+Hi,
+
+We're running a two-week game jam on Combos =E2=80=94 the Gamescom Creator =
+Challenge
+<https://combos.converge.ai/4gamescom>. It closes on 14 August, and the top
+10 games get set up playable on the floor at gamescom 2026 in Cologne.
+
+The brief is one line: make a game that stops a stranger who wasn't going
+to stop. Thirty seconds to earn someone's attention in a loud hall. That's
+the whole skill.
+
+Build it in the browser, right on Combos. Any engine, any AI tool =E2=80=94=
+ we
+don't mind how it got made, only whether it stops someone. There's no entry
+fee, you can submit up to four games, solo or as a team.
+
+There are 13 awards in total, from a prize pool of 15,000 USD:
+=E2=80=A2 Grand prize =E2=80=94 8,000 USD, up to 2,000 USD toward flights, =
+unlimited
+credits, and a place at gamescom in person
+=E2=80=A2 Runner-up and third =E2=80=94 1,500 and 1,000 USD, each with a ye=
+ar of unlimited
+credits
+=E2=80=A2 Most Viral and Special Categories =E2=80=94 10 further awards, 50=
+0 and 100 USD
+each
+=E2=80=A2 Every entrant =E2=80=94 featured creator status and credits, whet=
+her or not you
+place
+
+Entries close on 14 August, which leaves a little under two weeks of build
+time. If you have questions about entering, write to
+support@combos.converge.ai.
+Open the challenge page <https://combos.converge.ai/4gamescom>
+
+Best,
+Combos
+The Converge AI team
+
+
+You're receiving this because you have a Combos account.
+Unsubscribe <support@combos.converge.ai?subject=3DUnsubscribe>
+
+Converge AI, Singapore  =C2=B7  support@combos.converge.ai
+
+--000000000000f39d7f0658c24ad6
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><br><br><div class=3D"gmail_quote gmail_quote_container"><=
+div dir=3D"ltr" class=3D"gmail_attr">---------- Forwarded message ---------=
+<br>From: <strong class=3D"gmail_sendername" dir=3D"auto">Combos</strong> <=
+span dir=3D"auto">&lt;<a href=3D"mailto:support@combos.converge.ai">support=
+@combos.converge.ai</a>&gt;</span><br>Date: Tue, Aug 4, 2026 at 2:09=E2=80=
+=AFPM<br>Subject: 15,000 USD game jam, live on Combos<br>To:  &lt;<a href=
+=3D"mailto:ajgangasara123@gmail.com">ajgangasara123@gmail.com</a>&gt;<br></=
+div><br><br><div class=3D"msg-4750222221887929902"><u></u>
+
+
+
+
+
+
+
+
+
+
+
+
+<div style=3D"margin:0;padding:0;background-color:#ffffff">
+
+
+<div style=3D"display:none;font-size:1px;line-height:1px;max-height:0;max-w=
+idth:0;opacity:0;overflow:hidden">
+  Two weeks to build. The top 10 games go playable on the floor at gamescom=
+ 2026.
+</div>
+
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" bgcolor=3D"#ffffff" style=3D"background-color:#ffffff">
+<tbody><tr>
+<td align=3D"center" style=3D"padding:0">
+
+  <table role=3D"presentation" class=3D"m_-4750222221887929902wrap" width=
+=3D"600" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" bgcolor=3D"#fffff=
+f" style=3D"width:600px;max-width:600px;background-color:#ffffff">
+
+   =20
+    <tbody><tr>
+      <td class=3D"m_-4750222221887929902pad" align=3D"left" style=3D"paddi=
+ng:40px 32px 0 32px;text-align:left;font-family:Helvetica,Arial,sans-serif"=
+>
+
+        <p class=3D"m_-4750222221887929902copy" style=3D"margin:0 0 22px 0;=
+font-size:17px;line-height:27px;color:#111111">Hi,</p>
+
+        <p class=3D"m_-4750222221887929902copy" style=3D"margin:0 0 18px 0;=
+font-size:17px;line-height:27px;color:#444444">
+          We&#39;re running a two-week game jam on Combos =E2=80=94 the
+          <a href=3D"https://combos.converge.ai/4gamescom" style=3D"color:#=
+111111;font-weight:bold;text-decoration:underline" target=3D"_blank">Gamesc=
+om Creator Challenge</a>.
+          It closes on 14 August, and the top 10 games get set up playable =
+on the floor at gamescom 2026 in Cologne.
+        </p>
+
+        <p class=3D"m_-4750222221887929902copy" style=3D"margin:0 0 18px 0;=
+font-size:17px;line-height:27px;color:#444444">
+          The brief is one line: <span style=3D"color:#111111;font-weight:b=
+old">make a game that stops a stranger who wasn&#39;t going to stop.</span>
+          Thirty seconds to earn someone&#39;s attention in a loud hall. Th=
+at&#39;s the whole skill.
+        </p>
+
+        <p class=3D"m_-4750222221887929902copy" style=3D"margin:0 0 18px 0;=
+font-size:17px;line-height:27px;color:#444444">
+          Build it in the browser, right on Combos. Any engine, any AI tool=
+ =E2=80=94 we don&#39;t mind how it got made,
+          only whether it stops someone. There&#39;s no entry fee, you can =
+submit up to four games, solo or as a team.
+        </p>
+
+        <p class=3D"m_-4750222221887929902copy" style=3D"margin:0 0 20px 0;=
+font-size:17px;line-height:27px;color:#444444">
+          There are 13 awards in total, from a prize pool of 15,000 USD:
+        </p>
+
+      </td>
+    </tr>
+
+   =20
+    <tr>
+      <td class=3D"m_-4750222221887929902pad" align=3D"left" style=3D"paddi=
+ng:0 32px;text-align:left">
+        <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0" bgcolor=3D"#f6f6f6" style=3D"background-color:#f6=
+f6f6;border-radius:6px">
+          <tbody><tr>
+            <td align=3D"left" style=3D"padding:22px 24px;text-align:left;f=
+ont-family:Helvetica,Arial,sans-serif">
+              <table role=3D"presentation" width=3D"100%" cellpadding=3D"0"=
+ cellspacing=3D"0" border=3D"0">
+                <tbody><tr>
+                  <td valign=3D"top" width=3D"16" aria-hidden=3D"true" styl=
+e=3D"width:16px;padding:0 0 14px 0;font-size:17px;line-height:27px;color:#9=
+99999">=E2=80=A2</td>
+                  <td class=3D"m_-4750222221887929902copy" style=3D"padding=
+:0 0 14px 8px;font-size:17px;line-height:27px;color:#444444">
+                    <span style=3D"color:#111111;font-weight:bold">Grand pr=
+ize</span> =E2=80=94 8,000 USD, up to 2,000 USD toward flights, unlimited c=
+redits, and a place at gamescom in person
+                  </td>
+                </tr>
+                <tr>
+                  <td valign=3D"top" width=3D"16" aria-hidden=3D"true" styl=
+e=3D"width:16px;padding:0 0 14px 0;font-size:17px;line-height:27px;color:#9=
+99999">=E2=80=A2</td>
+                  <td class=3D"m_-4750222221887929902copy" style=3D"padding=
+:0 0 14px 8px;font-size:17px;line-height:27px;color:#444444">
+                    <span style=3D"color:#111111;font-weight:bold">Runner-u=
+p and third</span> =E2=80=94 1,500 and 1,000 USD, each with a year of unlim=
+ited credits
+                  </td>
+                </tr>
+                <tr>
+                  <td valign=3D"top" width=3D"16" aria-hidden=3D"true" styl=
+e=3D"width:16px;padding:0 0 14px 0;font-size:17px;line-height:27px;color:#9=
+99999">=E2=80=A2</td>
+                  <td class=3D"m_-4750222221887929902copy" style=3D"padding=
+:0 0 14px 8px;font-size:17px;line-height:27px;color:#444444">
+                    <span style=3D"color:#111111;font-weight:bold">Most Vir=
+al and Special Categories</span> =E2=80=94 10 further awards, 500 and 100 U=
+SD each
+                  </td>
+                </tr>
+                <tr>
+                  <td valign=3D"top" width=3D"16" aria-hidden=3D"true" styl=
+e=3D"width:16px;padding:0;font-size:17px;line-height:27px;color:#999999">=
+=E2=80=A2</td>
+                  <td class=3D"m_-4750222221887929902copy" style=3D"padding=
+:0 0 0 8px;font-size:17px;line-height:27px;color:#444444">
+                    <span style=3D"color:#111111;font-weight:bold">Every en=
+trant</span> =E2=80=94 featured creator status and credits, whether or not =
+you place
+                  </td>
+                </tr>
+              </tbody></table>
+            </td>
+          </tr>
+        </tbody></table>
+      </td>
+    </tr>
+
+   =20
+    <tr>
+      <td class=3D"m_-4750222221887929902pad" align=3D"left" style=3D"paddi=
+ng:24px 32px 0 32px;text-align:left;font-family:Helvetica,Arial,sans-serif"=
+>
+        <p class=3D"m_-4750222221887929902copy" style=3D"margin:0 0 18px 0;=
+font-size:17px;line-height:27px;color:#444444">
+          Entries close on <span style=3D"color:#111111;font-weight:bold">1=
+4 August</span>, which leaves a little under two weeks of build time.
+          If you have questions about entering, write to
+          <a href=3D"mailto:support@combos.converge.ai" style=3D"color:#111=
+111;text-decoration:underline" target=3D"_blank">support@combos.converge.ai=
+</a>.
+        </p>
+      </td>
+    </tr>
+
+   =20
+    <tr>
+      <td class=3D"m_-4750222221887929902pad" align=3D"left" style=3D"paddi=
+ng:10px 32px 0 32px;text-align:left">
+        <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" bo=
+rder=3D"0">
+          <tbody><tr>
+            <td align=3D"center" bgcolor=3D"#111111" style=3D"background-co=
+lor:#111111;border-radius:5px">
+              <a href=3D"https://combos.converge.ai/4gamescom" style=3D"dis=
+play:inline-block;padding:13px 26px;font-family:Helvetica,Arial,sans-serif;=
+font-size:15px;line-height:18px;font-weight:bold;color:#ffffff;text-decorat=
+ion:none;border-radius:5px" target=3D"_blank">Open the challenge page</a>
+            </td>
+          </tr>
+        </tbody></table>
+      </td>
+    </tr>
+
+   =20
+    <tr>
+      <td class=3D"m_-4750222221887929902pad" align=3D"left" style=3D"paddi=
+ng:28px 32px 0 32px;text-align:left;font-family:Helvetica,Arial,sans-serif"=
+>
+        <p class=3D"m_-4750222221887929902copy" style=3D"margin:0;font-size=
+:17px;line-height:27px;color:#444444">
+          Best,<br>
+          <span style=3D"color:#111111;font-weight:bold">Combos</span><br>
+          The Converge AI team
+        </p>
+      </td>
+    </tr>
+
+   =20
+    <tr>
+      <td class=3D"m_-4750222221887929902pad" align=3D"left" style=3D"paddi=
+ng:30px 32px 36px 32px;text-align:left;font-family:Helvetica,Arial,sans-ser=
+if">
+        <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+          <tbody><tr>
+            <td style=3D"border-top:1px solid #e8e8e8;font-size:0;line-heig=
+ht:0;height:1px">=C2=A0</td>
+          </tr>
+        </tbody></table>
+        <p style=3D"margin:18px 0 0 0;font-size:12px;line-height:19px;color=
+:#8a8a8a">
+          You&#39;re receiving this because you have a Combos account.<br>
+          <a href=3D"mailto:support@combos.converge.ai?subject=3DUnsubscrib=
+e" style=3D"color:#8a8a8a;text-decoration:underline" target=3D"_blank">Unsu=
+bscribe</a>
+        </p>
+        <p style=3D"margin:10px 0 0 0;font-size:12px;line-height:19px;color=
+:#8a8a8a">
+          Converge AI, Singapore =C2=A0=C2=B7=C2=A0 <a href=3D"mailto:suppo=
+rt@combos.converge.ai" target=3D"_blank">support@combos.converge.ai</a>
+        </p>
+      </td>
+    </tr>
+
+  </tbody></table>
+
+</td>
+</tr>
+</tbody></table>
+
+</div>
+</div></div></div>
+
+--000000000000f39d7f0658c24ad6--

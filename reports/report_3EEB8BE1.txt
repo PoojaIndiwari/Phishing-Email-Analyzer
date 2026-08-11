@@ -1,0 +1,52 @@
+
+======================================================================
+                    SOC ANALYST REPORT
+======================================================================
+
+EMAIL INFORMATION
+----------------------------------------------------------------------
+From:       Microsoft Security <security@micr0soft-security.com>
+To:         employee@example.com
+Subject:    URGENT: Your Microsoft Account Will Be Suspended
+Date:       Tue, 11 Aug 2026 08:20:00 +0530
+Reply-To:   account-recovery@secure-verification-login.com
+
+RISK ASSESSMENT
+----------------------------------------------------------------------
+Risk Score: 70/100
+Severity:   CRITICAL
+Verdict:    LIKELY PHISHING
+
+SUSPICIOUS INDICATORS
+----------------------------------------------------------------------
+[!] Sender and Reply-To addresses do not match
+[!] URL uses an IP address instead of a domain name
+[!] URL contains suspicious characters
+[!] URL contains potentially suspicious keywords: login, verify, account
+
+URL ANALYSIS
+----------------------------------------------------------------------
+
+URL #1
+URL:         http://192.168.1.100/login/verify-account?user=employee@example.com
+Domain:      192.168.1.100
+Risk Score:  50/100
+  - URL uses an IP address instead of a domain name
+  - URL contains suspicious characters
+  - URL contains potentially suspicious keywords: login, verify, account
+
+RECOMMENDED ACTIONS
+----------------------------------------------------------------------
+[!] Do not click any links in the email.
+[!] Do not provide credentials or sensitive information.
+[!] Quarantine the email.
+[!] Report the email to the security team.
+[!] Investigate the sender and URLs further.
+
+ANALYST CONCLUSION
+----------------------------------------------------------------------
+This email contains multiple indicators associated with phishing activity and should be treated as a high-priority security incident.
+
+======================================================================
+                 END OF SOC ANALYST REPORT
+======================================================================

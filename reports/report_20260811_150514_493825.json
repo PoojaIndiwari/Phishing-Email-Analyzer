@@ -1,0 +1,76 @@
+{
+    "report_id": "report_20260811_150514_493825",
+    "created_at": "2026-08-11T15:05:14.493887",
+    "data": {
+        "email": {
+            "from": "Microsoft Security <security@micr0soft-security.com>",
+            "to": "employee@example.com",
+            "subject": "URGENT: Your Microsoft Account Will Be Suspended",
+            "date": "Tue, 11 Aug 2026 08:20:00 +0530",
+            "reply_to": "account-recovery@secure-verification-login.com",
+            "body": "Dear User,\n\nWe detected unusual activity on your Microsoft account.\n\nYour account will be permanently suspended within 24 hours unless you\ncomplete the security verification immediately.\n\nPlease verify your account using the secure verification link below:\n\nhttp://192.168.1.100/login/verify-account?user=employee@example.com\n\nYou must confirm your password and account information to prevent\naccount suspension.\n\nIf you do not complete this verification, your account access may be\nrestricted.\n\nMicrosoft Security Team"
+        },
+        "risk": {
+            "risk_score": 70,
+            "severity": "CRITICAL",
+            "verdict": "LIKELY PHISHING",
+            "indicators": [
+                "Sender and Reply-To addresses do not match",
+                "URL uses an IP address instead of a domain name",
+                "URL contains suspicious characters",
+                "URL contains potentially suspicious keywords: login, verify, account"
+            ]
+        },
+        "urls": [
+            {
+                "url": "http://192.168.1.100/login/verify-account?user=employee@example.com",
+                "domain": "192.168.1.100",
+                "risk_score": 50,
+                "findings": [
+                    "URL uses an IP address instead of a domain name",
+                    "URL contains suspicious characters",
+                    "URL contains potentially suspicious keywords: login, verify, account"
+                ]
+            }
+        ]
+    },
+    "email": {
+        "from": "Microsoft Security <security@micr0soft-security.com>",
+        "to": "employee@example.com",
+        "subject": "URGENT: Your Microsoft Account Will Be Suspended",
+        "date": "Tue, 11 Aug 2026 08:20:00 +0530",
+        "reply_to": "account-recovery@secure-verification-login.com",
+        "body": "Dear User,\n\nWe detected unusual activity on your Microsoft account.\n\nYour account will be permanently suspended within 24 hours unless you\ncomplete the security verification immediately.\n\nPlease verify your account using the secure verification link below:\n\nhttp://192.168.1.100/login/verify-account?user=employee@example.com\n\nYou must confirm your password and account information to prevent\naccount suspension.\n\nIf you do not complete this verification, your account access may be\nrestricted.\n\nMicrosoft Security Team"
+    },
+    "risk": {
+        "risk_score": 70,
+        "severity": "CRITICAL",
+        "verdict": "LIKELY PHISHING",
+        "indicators": [
+            "Sender and Reply-To addresses do not match",
+            "URL uses an IP address instead of a domain name",
+            "URL contains suspicious characters",
+            "URL contains potentially suspicious keywords: login, verify, account"
+        ]
+    },
+    "urls": [
+        {
+            "url": "http://192.168.1.100/login/verify-account?user=employee@example.com",
+            "domain": "192.168.1.100",
+            "risk_score": 50,
+            "findings": [
+                "URL uses an IP address instead of a domain name",
+                "URL contains suspicious characters",
+                "URL contains potentially suspicious keywords: login, verify, account"
+            ]
+        }
+    ],
+    "analysis_summary": {
+        "phishing": true,
+        "risk_score": 70,
+        "severity": "CRITICAL",
+        "verdict": "LIKELY PHISHING",
+        "url_count": 1,
+        "indicator_count": 4
+    }
+}

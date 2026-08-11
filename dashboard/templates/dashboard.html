@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PhishGuard | SOC Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                PG
+            </div>
+
+            <div>
+                <h1>PHISHGUARD</h1>
+                <span>SOC ANALYTICS</span>
+            </div>
+
+        </div>
+
+
+        <nav>
+
+            <div class="nav-title">
+                OPERATIONS
+            </div>
+
+            <a
+                href="{{ url_for('dashboard') }}"
+                class="nav-link active"
+            >
+                <span>▣</span>
+                Dashboard
+            </a>
+
+            <a
+                href="#analysis"
+                class="nav-link"
+            >
+                <span>✉</span>
+                Email Analysis
+            </a>
+
+            <a
+                href="#indicators"
+                class="nav-link"
+            >
+                <span>◉</span>
+                Indicators
+            </a>
+
+            <div class="nav-title">
+                CASE MANAGEMENT
+            </div>
+
+            <a
+                href="{{ url_for('reports') }}"
+                class="nav-link"
+            >
+                <span>▤</span>
+                Analyst Reports
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-footer">
+
+            <div class="system-online">
+
+                <span class="online-dot"></span>
+
+                <div>
+                    <strong>Analyzer Online</strong>
+                    <small>System operational</small>
+                </div>
+
+            </div>
+
+            <p>PHISHGUARD v1.0</p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <span class="eyebrow">
+                    SECURITY OPERATIONS CENTER
+                </span>
+
+                <h2>
+                    Threat Analysis Dashboard
+                </h2>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <div class="live">
+                    <span></span>
+                    LIVE MONITORING
+                </div>
+
+
+                <div class="analyst">
+
+                    <div class="avatar">
+                        SA
+                    </div>
+
+                    <div>
+                        <strong>SOC Analyst</strong>
+                        <small>Security Operations</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+
+        <section class="content">
+
+
+            <!-- SYSTEM STATUS -->
+
+            <div class="system-alert">
+
+                <div class="alert-symbol">
+                    ✓
+                </div>
+
+                <div>
+
+                    <strong>
+                        Security monitoring active
+                    </strong>
+
+                    <p>
+                        Phishing email analysis engine is ready.
+                    </p>
+
+                </div>
+
+                <span class="alert-status">
+                    SYSTEM OPERATIONAL
+                </span>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-heading">
+                        EMAILS ANALYZED
+                    </div>
+
+                    <div
+                        class="stat-number"
+                        data-stat="emails"
+                    >
+                        {{ email_count }}
+                    </div>
+
+                    <div class="stat-description">
+                        Total investigations
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card threat-card">
+
+                    <div class="stat-heading">
+                        THREATS DETECTED
+                    </div>
+
+                    <div
+                        class="stat-number danger-number"
+                        data-stat="threats"
+                    >
+                        {{ threat_count }}
+                    </div>
+
+                    <div class="stat-description">
+                        Suspicious investigations
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-heading">
+                        MALICIOUS URLS
+                    </div>
+
+                    <div
+                        class="stat-number warning-number"
+                        data-stat="urls"
+                    >
+                        {{ malicious_urls }}
+                    </div>
+
+                    <div class="stat-description">
+                        URL threat indicators
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-heading">
+                        AVG RISK SCORE
+                    </div>
+
+                    <div class="stat-number">
+
+                        <span data-stat="risk">
+                            {{ average_risk }}
+                        </span>
+
+                        <small>/100</small>
+
+                    </div>
+
+                    <div class="stat-description">
+                        Overall risk
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- UPLOAD -->
+
+            <div
+                class="panel upload-panel"
+                id="analysis"
+            >
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            EMAIL INVESTIGATION
+                        </span>
+
+                        <h3>
+                            Analyze Suspicious Email
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <form
+                    action="{{ url_for('analyze') }}"
+                    method="POST"
+                    enctype="multipart/form-data"
+                    class="upload-form"
+                >
+
+                    <div class="upload-box">
+
+                        <div class="upload-icon">
+                            ✉
+                        </div>
+
+                        <h4>
+                            Upload an email for analysis
+                        </h4>
+
+                        <p>
+                            Select a suspicious .eml file
+                        </p>
+
+                        <input
+                            type="file"
+                            name="email_file"
+                            accept=".eml"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="analyze-button"
+                    >
+                        ANALYZE EMAIL
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- LATEST ANALYSIS -->
+
+            <div class="panel latest-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            LATEST INVESTIGATION
+                        </span>
+
+                        <h3>
+                            Current Email Assessment
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                {% if latest %}
+
+                <div class="latest-grid">
+
+                    <div class="latest-score">
+
+                        <span class="score-label">
+                            RISK SCORE
+                        </span>
+
+                        <strong data-latest="score">
+                            {{ latest.risk.risk_score }}
+                        </strong>
+
+                        <span>
+                            /100
+                        </span>
+
+                    </div>
+
+
+                    <div class="assessment-box">
+
+                        <span>
+                            SEVERITY
+                        </span>
+
+                        <strong data-latest="severity">
+                            {{ latest.risk.severity }}
+                        </strong>
+
+                    </div>
+
+
+                    <div class="assessment-box">
+
+                        <span>
+                            VERDICT
+                        </span>
+
+                        <strong data-latest="verdict">
+                            {{ latest.risk.verdict }}
+                        </strong>
+
+                    </div>
+
+
+                    <div class="assessment-box">
+
+                        <span>
+                            SUBJECT
+                        </span>
+
+                        <strong data-latest="subject">
+                            {{ latest.email.subject }}
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                {% else %}
+
+                <div class="empty-state">
+
+                    <strong>
+                        No email analyzed yet
+                    </strong>
+
+                    <p>
+                        Upload an .eml file above to begin.
+                    </p>
+
+                </div>
+
+                {% endif %}
+
+            </div>
+
+
+            <!-- INVESTIGATIONS -->
+
+            <div class="panel investigations">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            SECURITY OPERATIONS
+                        </span>
+
+                        <h3>
+                            Recent Investigations
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                {% if reports %}
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>REPORT</th>
+                                <th>RISK</th>
+                                <th>VERDICT</th>
+                                <th>MODIFIED</th>
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                        {% for report in reports %}
+
+                            <tr>
+
+                                <td>
+                                    <span class="case-id">
+                                        {{ report.name }}
+                                    </span>
+                                </td>
+
+                                <td>
+                                    {{ report.data.risk.risk_score }}/100
+                                </td>
+
+                                <td>
+                                    {{ report.data.risk.verdict }}
+                                </td>
+
+                                <td>
+                                    {{ report.modified }}
+                                </td>
+
+                            </tr>
+
+                        {% endfor %}
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                {% else %}
+
+                <div class="empty-state">
+
+                    <strong>
+                        No investigations yet
+                    </strong>
+
+                    <p>
+                        Upload an .eml file above to begin.
+                    </p>
+
+                </div>
+
+                {% endif %}
+
+            </div>
+
+
+            <!-- INDICATORS -->
+
+            <div
+                class="panel"
+                id="indicators"
+            >
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            THREAT INTELLIGENCE
+                        </span>
+
+                        <h3>
+                            Detection Framework
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="indicator-list">
+
+                    <div class="indicator">
+
+                        <span class="indicator-type">
+                            URL
+                        </span>
+
+                        <div>
+                            <strong>
+                                Malicious URL Detection
+                            </strong>
+
+                            <small>
+                                IP addresses, shorteners,
+                                suspicious keywords and domains
+                            </small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="indicator">
+
+                        <span class="indicator-type">
+                            EMAIL
+                        </span>
+
+                        <div>
+                            <strong>
+                                Sender / Reply-To Analysis
+                            </strong>
+
+                            <small>
+                                Detects sender identity mismatches
+                            </small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="indicator">
+
+                        <span class="indicator-type">
+                            RISK
+                        </span>
+
+                        <div>
+                            <strong>
+                                Risk Scoring Engine
+                            </strong>
+
+                            <small>
+                                Aggregates indicators into a 0–100 score
+                            </small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MITRE -->
+
+            <div class="panel mitre-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            ATTACK MAPPING
+                        </span>
+
+                        <h3>
+                            MITRE ATT&CK Indicators
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="mitre-grid">
+
+                    <div class="mitre-card">
+
+                        <span>
+                            T1566
+                        </span>
+
+                        <strong>
+                            Phishing
+                        </strong>
+
+                        <small>
+                            Initial Access
+                        </small>
+
+                    </div>
+
+
+                    <div class="mitre-card">
+
+                        <span>
+                            T1566.002
+                        </span>
+
+                        <strong>
+                            Spearphishing Link
+                        </strong>
+
+                        <small>
+                            Initial Access
+                        </small>
+
+                    </div>
+
+
+                    <div class="mitre-card">
+
+                        <span>
+                            T1056
+                        </span>
+
+                        <strong>
+                            Input Capture
+                        </strong>
+
+                        <small>
+                            Credential Access
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script
+    src="{{ url_for('static', filename='script.js') }}"
+></script>
+
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+======================================================================
+              PHISHGUARD SOC ANALYST REPORT
+======================================================================
+
+EMAIL INFORMATION
+----------------------------------------------------------------------
+From:       Microsoft Security <security@microsoft-security-alert.example>
+To:         employee@example.com
+Subject:    Urgent Account Verification Required
+Date:       Tue, 11 Aug 2026 10:30:00 +0530
+Reply-To:   verify-account@support.example
+
+RISK ASSESSMENT
+----------------------------------------------------------------------
+Risk Score: 90/100
+Severity:   CRITICAL
+Verdict:    LIKELY PHISHING
+
+SUSPICIOUS INDICATORS
+----------------------------------------------------------------------
+- Sender and Reply-To addresses do not match
+- URL uses an IP address instead of a domain name
+- URL contains potentially suspicious keywords: login, verify
+- URL uses a known URL shortening service
+- URL contains potentially suspicious keywords: verification, account
+
+URL ANALYSIS
+----------------------------------------------------------------------
+
+URL #1
+URL:         https://192.168.10.25/login/verify
+Domain:      192.168.10.25
+Risk Score:  40/100
+Finding:     URL uses an IP address instead of a domain name
+Finding:     URL contains potentially suspicious keywords: login, verify
+
+URL #2
+URL:         https://bit.ly/account-verification
+Domain:      bit.ly
+Risk Score:  30/100
+Finding:     URL uses a known URL shortening service
+Finding:     URL contains potentially suspicious keywords: verification, account
+
+RECOMMENDED ACTIONS
+----------------------------------------------------------------------
+- Do not click any links.
+- Do not provide credentials.
+- Quarantine the email.
+- Report the email to the security team.
+- Investigate the sender and URLs.
+
+======================================================================

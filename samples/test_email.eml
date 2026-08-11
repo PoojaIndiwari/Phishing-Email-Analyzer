@@ -1,0 +1,28 @@
+From: Microsoft Security <security@microsoft-security-alert.example>
+To: employee@example.com
+Subject: Urgent Account Verification Required
+Date: Tue, 11 Aug 2026 10:30:00 +0530
+Reply-To: verify-account@support.example
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+We detected unusual activity on your account.
+
+To protect your account, you must verify your identity immediately.
+
+Please complete the security verification using the link below:
+
+https://192.168.10.25/login/verify
+
+You can also use our shortened verification link:
+
+https://bit.ly/account-verification
+
+Failure to verify your account may result in temporary account suspension.
+
+Please confirm your account password and security information.
+
+Regards,
+Microsoft Security Team

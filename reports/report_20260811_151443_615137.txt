@@ -1,0 +1,40 @@
+======================================================================
+              PHISHGUARD SOC ANALYST REPORT
+======================================================================
+
+EMAIL INFORMATION
+----------------------------------------------------------------------
+From:       Ajitha Gangasara <ajgangasara123@gmail.com>
+To:         poojagangodawila@gmail.com
+Subject:    Fwd: 15,000 USD game jam, live on Combos
+Date:       Tue, 11 Aug 2026 15:12:29 +0530
+Reply-To:   
+
+RISK ASSESSMENT
+----------------------------------------------------------------------
+Risk Score: 0/100
+Severity:   INFO
+Verdict:    NO SIGNIFICANT PHISHING INDICATORS
+
+SUSPICIOUS INDICATORS
+----------------------------------------------------------------------
+No significant suspicious indicators detected.
+
+URL ANALYSIS
+----------------------------------------------------------------------
+
+URL #1
+URL:         https://combos.converge.ai/4gamescom>
+Domain:      combos.converge.ai
+Risk Score:  0/100
+
+URL #2
+URL:         https://combos.converge.ai/4gamescom>
+Domain:      combos.converge.ai
+Risk Score:  0/100
+
+RECOMMENDED ACTIONS
+----------------------------------------------------------------------
+- No immediate phishing response required.
+
+======================================================================

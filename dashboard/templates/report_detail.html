@@ -1,0 +1,923 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>PhishGuard | Investigation Report</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================================================= -->
+    <!-- SIDEBAR -->
+    <!-- ================================================= -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                PG
+            </div>
+
+            <div>
+                <h1>PHISHGUARD</h1>
+                <span>SOC ANALYTICS</span>
+            </div>
+
+        </div>
+
+
+        <nav>
+
+            <div class="nav-title">
+                OPERATIONS
+            </div>
+
+            <a
+                href="{{ url_for('dashboard') }}"
+                class="nav-link"
+            >
+                <span>01</span>
+                Dashboard
+            </a>
+
+
+            <a
+                href="{{ url_for('dashboard') }}#analysis"
+                class="nav-link"
+            >
+                <span>02</span>
+                Email Analysis
+            </a>
+
+
+            <a
+                href="{{ url_for('dashboard') }}#indicators"
+                class="nav-link"
+            >
+                <span>03</span>
+                Indicators
+            </a>
+
+
+            <a
+                href="{{ url_for('dashboard') }}#investigations"
+                class="nav-link"
+            >
+                <span>04</span>
+                Investigations
+            </a>
+
+
+            <div class="nav-title">
+                CASE MANAGEMENT
+            </div>
+
+
+            <a
+                href="{{ url_for('reports') }}"
+                class="nav-link active"
+            >
+                <span>05</span>
+                Analyst Reports
+            </a>
+
+
+            <a
+                href="{{ url_for('dashboard') }}#mitre"
+                class="nav-link"
+            >
+                <span>06</span>
+                MITRE ATT&CK
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-footer">
+
+            <div class="system-online">
+
+                <span class="online-dot"></span>
+
+                <div>
+                    <strong>Analyzer Online</strong>
+                    <small>System operational</small>
+                </div>
+
+            </div>
+
+            <p>PHISHGUARD v1.0</p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================================================= -->
+    <!-- MAIN -->
+    <!-- ================================================= -->
+
+    <main class="main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <span class="eyebrow">
+                    SECURITY OPERATIONS CENTER
+                </span>
+
+                <h2>
+                    Investigation Report
+                </h2>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <div class="live">
+
+                    <span></span>
+
+                    ANALYSIS COMPLETE
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================================================= -->
+        <!-- CONTENT -->
+        <!-- ================================================= -->
+
+        <section class="content">
+
+
+            <!-- ================================================= -->
+            <!-- REPORT HEADER -->
+            <!-- ================================================= -->
+
+            <div class="panel report-header">
+
+                <div>
+
+                    <span class="panel-label">
+                        CASE REPORT
+                    </span>
+
+                    <h3>
+                        {{ filename }}
+                    </h3>
+
+                    <p class="report-meta">
+                        Generated:
+                        {{ report.created_at }}
+                    </p>
+
+                </div>
+
+
+                <div class="report-actions">
+
+                    <a
+                        href="{{ url_for(
+                            'download_report',
+                            filename=filename
+                        ) }}"
+                        class="analyze-button"
+                    >
+                        DOWNLOAD REPORT
+                    </a>
+
+
+                    <a
+                        href="{{ url_for('reports') }}"
+                        class="secondary-button"
+                    >
+                        BACK TO REPORTS
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- RISK SUMMARY -->
+            <!-- ================================================= -->
+
+            <div class="stats">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-heading">
+                        RISK SCORE
+                    </div>
+
+                    <div class="stat-number">
+                        {{ report.risk.risk_score }}
+                        <small>/100</small>
+                    </div>
+
+                    <div class="stat-description">
+                        Overall phishing risk
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-heading">
+                        SEVERITY
+                    </div>
+
+                    <div class="stat-number report-severity">
+                        {{ report.risk.severity }}
+                    </div>
+
+                    <div class="stat-description">
+                        Threat classification
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-heading">
+                        URLS ANALYZED
+                    </div>
+
+                    <div class="stat-number">
+                        {{ report.urls|length }}
+                    </div>
+
+                    <div class="stat-description">
+                        Extracted from email
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-heading">
+                        INDICATORS
+                    </div>
+
+                    <div class="stat-number">
+                        {{ report.risk.indicators|length }}
+                    </div>
+
+                    <div class="stat-description">
+                        Suspicious indicators
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- VERDICT -->
+            <!-- ================================================= -->
+
+            <div class="panel verdict-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            ANALYST VERDICT
+                        </span>
+
+                        <h3>
+                            {{ report.risk.verdict }}
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="verdict-content">
+
+                    <div class="risk-score-large">
+
+                        <strong>
+                            {{ report.risk.risk_score }}
+                        </strong>
+
+                        <span>
+                            /100
+                        </span>
+
+                    </div>
+
+
+                    <div class="verdict-description">
+
+                        {% if report.risk.risk_score >= 70 %}
+
+                            <strong class="critical-text">
+                                HIGH PRIORITY SECURITY INCIDENT
+                            </strong>
+
+                            <p>
+                                The analyzed email contains multiple
+                                indicators associated with phishing
+                                activity. Immediate investigation and
+                                containment are recommended.
+                            </p>
+
+                        {% elif report.risk.risk_score >= 40 %}
+
+                            <strong class="warning-text">
+                                SUSPICIOUS EMAIL
+                            </strong>
+
+                            <p>
+                                The email contains suspicious
+                                characteristics and should be
+                                investigated before being trusted.
+                            </p>
+
+                        {% elif report.risk.risk_score >= 20 %}
+
+                            <strong class="warning-text">
+                                POTENTIALLY SUSPICIOUS
+                            </strong>
+
+                            <p>
+                                Some characteristics require
+                                additional verification.
+                            </p>
+
+                        {% else %}
+
+                            <strong>
+                                LOW RISK
+                            </strong>
+
+                            <p>
+                                No significant phishing indicators
+                                were identified by the current
+                                analysis engine.
+                            </p>
+
+                        {% endif %}
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- EMAIL INFORMATION -->
+            <!-- ================================================= -->
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            EMAIL FORENSICS
+                        </span>
+
+                        <h3>
+                            Email Information
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="email-details">
+
+
+                    <div class="detail-row">
+
+                        <span>
+                            FROM
+                        </span>
+
+                        <strong>
+                            {{ report.email.from }}
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <span>
+                            TO
+                        </span>
+
+                        <strong>
+                            {{ report.email.to }}
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <span>
+                            SUBJECT
+                        </span>
+
+                        <strong>
+                            {{ report.email.subject }}
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <span>
+                            DATE
+                        </span>
+
+                        <strong>
+                            {{ report.email.date }}
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <span>
+                            REPLY-TO
+                        </span>
+
+                        <strong>
+                            {{ report.email.reply_to or "Not specified" }}
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- SUSPICIOUS INDICATORS -->
+            <!-- ================================================= -->
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            DETECTION ENGINE
+                        </span>
+
+                        <h3>
+                            Suspicious Indicators
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                {% if report.risk.indicators %}
+
+                    <div class="indicator-list">
+
+                        {% for indicator in report.risk.indicators %}
+
+                            <div class="indicator">
+
+                                <span class="indicator-type">
+                                    IOC
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Suspicious Indicator
+                                    </strong>
+
+                                    <small>
+                                        {{ indicator }}
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        {% endfor %}
+
+                    </div>
+
+                {% else %}
+
+                    <div class="empty-state">
+
+                        <strong>
+                            No significant indicators detected
+                        </strong>
+
+                        <p>
+                            The analysis engine did not identify
+                            suspicious indicators.
+                        </p>
+
+                    </div>
+
+                {% endif %}
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- URL ANALYSIS -->
+            <!-- ================================================= -->
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            URL FORENSICS
+                        </span>
+
+                        <h3>
+                            URL Analysis
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                {% if report.urls %}
+
+                    <div class="table-wrapper">
+
+                        <table>
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>
+                                        URL
+                                    </th>
+
+                                    <th>
+                                        DOMAIN
+                                    </th>
+
+                                    <th>
+                                        RISK
+                                    </th>
+
+                                    <th>
+                                        FINDINGS
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                            {% for url in report.urls %}
+
+                                <tr>
+
+                                    <td class="url-cell">
+                                        {{ url.url }}
+                                    </td>
+
+                                    <td>
+                                        {{ url.domain }}
+                                    </td>
+
+                                    <td>
+
+                                        <span class="risk-badge">
+
+                                            {{ url.risk_score }}/100
+
+                                        </span>
+
+                                    </td>
+
+                                    <td>
+
+                                        {% if url.findings %}
+
+                                            {% for finding in url.findings %}
+
+                                                <div class="finding">
+                                                    {{ finding }}
+                                                </div>
+
+                                            {% endfor %}
+
+                                        {% else %}
+
+                                            <span class="safe-text">
+                                                No suspicious characteristics
+                                            </span>
+
+                                        {% endif %}
+
+                                    </td>
+
+                                </tr>
+
+                            {% endfor %}
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                {% else %}
+
+                    <div class="empty-state">
+
+                        <strong>
+                            No URLs detected
+                        </strong>
+
+                        <p>
+                            No URLs were extracted from the email.
+                        </p>
+
+                    </div>
+
+                {% endif %}
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- RECOMMENDED ACTIONS -->
+            <!-- ================================================= -->
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            SOC RESPONSE
+                        </span>
+
+                        <h3>
+                            Recommended Actions
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="recommendations">
+
+                    {% if report.risk.risk_score >= 70 %}
+
+                        <div class="recommendation">
+                            <span>01</span>
+                            Do not click any links in the email.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>02</span>
+                            Do not provide credentials or sensitive information.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>03</span>
+                            Quarantine the email.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>04</span>
+                            Report the incident to the security team.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>05</span>
+                            Investigate the sender and URLs further.
+                        </div>
+
+                    {% elif report.risk.risk_score >= 40 %}
+
+                        <div class="recommendation">
+                            <span>01</span>
+                            Treat the email as suspicious.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>02</span>
+                            Avoid clicking links or opening attachments.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>03</span>
+                            Verify the sender through a trusted channel.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>04</span>
+                            Consider escalating the case to the security team.
+                        </div>
+
+                    {% elif report.risk.risk_score >= 20 %}
+
+                        <div class="recommendation">
+                            <span>01</span>
+                            Exercise caution with this email.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>02</span>
+                            Verify unexpected requests before responding.
+                        </div>
+
+                    {% else %}
+
+                        <div class="recommendation">
+                            <span>01</span>
+                            No immediate phishing response required.
+                        </div>
+
+                        <div class="recommendation">
+                            <span>02</span>
+                            Continue normal email security procedures.
+                        </div>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- MITRE ATT&CK -->
+            <!-- ================================================= -->
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="panel-label">
+                            THREAT FRAMEWORK
+                        </span>
+
+                        <h3>
+                            MITRE ATT&CK Mapping
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="mitre-grid">
+
+                    <div class="mitre-card">
+
+                        <span>
+                            T1566
+                        </span>
+
+                        <strong>
+                            Phishing
+                        </strong>
+
+                        <small>
+                            Initial Access
+                        </small>
+
+                    </div>
+
+
+                    {% if report.urls %}
+
+                    <div class="mitre-card">
+
+                        <span>
+                            T1566.002
+                        </span>
+
+                        <strong>
+                            Spearphishing Link
+                        </strong>
+
+                        <small>
+                            Initial Access
+                        </small>
+
+                    </div>
+
+                    {% endif %}
+
+
+                    {% if report.risk.indicators %}
+
+                    <div class="mitre-card">
+
+                        <span>
+                            T1056
+                        </span>
+
+                        <strong>
+                            Input Capture
+                        </strong>
+
+                        <small>
+                            Credential Access
+                        </small>
+
+                    </div>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+
+            <!-- ================================================= -->
+            <!-- FOOTER -->
+            <!-- ================================================= -->
+
+            <div class="report-footer">
+
+                PHISHGUARD SOC ANALYTICS
+
+                <span>
+                    Automated Email Threat Analysis
+                </span>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script
+    src="{{ url_for('static', filename='script.js') }}"
+></script>
+
+</body>
+
+</html>
+```

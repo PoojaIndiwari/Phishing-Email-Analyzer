@@ -1,0 +1,96 @@
+======================================================================
+              PHISHGUARD SOC ANALYST REPORT
+======================================================================
+
+EMAIL INFORMATION
+----------------------------------------------------------------------
+From:       TryHackMe <donotreply@tryhackme.com>
+To:         poojagangodawila@gmail.com
+Subject:    🛎️ Management wants a word. 3 days left.
+Date:       Mon, 10 Aug 2026 12:37:00 +0000
+Reply-To:   
+
+RISK ASSESSMENT
+----------------------------------------------------------------------
+Risk Score: 10/100
+Severity:   LOW
+Verdict:    NO SIGNIFICANT PHISHING INDICATORS
+
+SUSPICIOUS INDICATORS
+----------------------------------------------------------------------
+- URL contains suspicious characters
+
+URL ANALYSIS
+----------------------------------------------------------------------
+
+URL #1
+URL:         https://tryhackme.com/dashboard
+Domain:      tryhackme.com
+Risk Score:  0/100
+
+URL #2
+URL:         https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7
+Domain:      tryhackme.com
+Risk Score:  0/100
+
+URL #3
+URL:         https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7
+Domain:      tryhackme.com
+Risk Score:  0/100
+
+URL #4
+URL:         https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7
+Domain:      tryhackme.com
+Risk Score:  0/100
+
+URL #5
+URL:         https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7
+Domain:      tryhackme.com
+Risk Score:  0/100
+
+URL #6
+URL:         https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7
+Domain:      tryhackme.com
+Risk Score:  0/100
+
+URL #7
+URL:         https://discord.gg/tryhackme
+Domain:      discord.gg
+Risk Score:  0/100
+
+URL #8
+URL:         https://twitter.com/tryhackme
+Domain:      twitter.com
+Risk Score:  0/100
+
+URL #9
+URL:         https://instagram.com/realtryhackme
+Domain:      instagram.com
+Risk Score:  0/100
+
+URL #10
+URL:         https://linkedin.com/company/tryhackme
+Domain:      linkedin.com
+Risk Score:  0/100
+
+URL #11
+URL:         https://youtube.com/@realtryhackme
+Domain:      youtube.com
+Risk Score:  10/100
+Finding:     URL contains suspicious characters
+
+URL #12
+URL:         https://tryhackme.com/terms
+Domain:      tryhackme.com
+Risk Score:  0/100
+
+URL #13
+URL:         https://track.customer.io/unsubscribe/dgTK1QULAKWatwOkmrcDAZ_rrSP3Malq7ruXGISKfw==
+Domain:      track.customer.io
+Risk Score:  0/100
+
+RECOMMENDED ACTIONS
+----------------------------------------------------------------------
+- No immediate phishing response required.
+
+======================================================================

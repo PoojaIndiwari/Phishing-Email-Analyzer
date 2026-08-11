@@ -1,0 +1,94 @@
+{
+    "report_id": "report_20260811_150633_973021",
+    "created_at": "2026-08-11T15:06:33.973067",
+    "data": {
+        "email": {
+            "from": "Microsoft Security <security@microsoft-security-alert.example>",
+            "to": "employee@example.com",
+            "subject": "Urgent Account Verification Required",
+            "date": "Tue, 11 Aug 2026 10:30:00 +0530",
+            "reply_to": "verify-account@support.example",
+            "body": "Hello,\n\nWe detected unusual activity on your account.\n\nTo protect your account, you must verify your identity immediately.\n\nPlease complete the security verification using the link below:\n\nhttps://192.168.10.25/login/verify\n\nYou can also use our shortened verification link:\n\nhttps://bit.ly/account-verification\n\nFailure to verify your account may result in temporary account suspension.\n\nPlease confirm your account password and security information.\n\nRegards,\nMicrosoft Security Team"
+        },
+        "risk": {
+            "risk_score": 90,
+            "severity": "CRITICAL",
+            "verdict": "LIKELY PHISHING",
+            "indicators": [
+                "Sender and Reply-To addresses do not match",
+                "URL uses an IP address instead of a domain name",
+                "URL contains potentially suspicious keywords: login, verify",
+                "URL uses a known URL shortening service",
+                "URL contains potentially suspicious keywords: verification, account"
+            ]
+        },
+        "urls": [
+            {
+                "url": "https://192.168.10.25/login/verify",
+                "domain": "192.168.10.25",
+                "risk_score": 40,
+                "findings": [
+                    "URL uses an IP address instead of a domain name",
+                    "URL contains potentially suspicious keywords: login, verify"
+                ]
+            },
+            {
+                "url": "https://bit.ly/account-verification",
+                "domain": "bit.ly",
+                "risk_score": 30,
+                "findings": [
+                    "URL uses a known URL shortening service",
+                    "URL contains potentially suspicious keywords: verification, account"
+                ]
+            }
+        ]
+    },
+    "email": {
+        "from": "Microsoft Security <security@microsoft-security-alert.example>",
+        "to": "employee@example.com",
+        "subject": "Urgent Account Verification Required",
+        "date": "Tue, 11 Aug 2026 10:30:00 +0530",
+        "reply_to": "verify-account@support.example",
+        "body": "Hello,\n\nWe detected unusual activity on your account.\n\nTo protect your account, you must verify your identity immediately.\n\nPlease complete the security verification using the link below:\n\nhttps://192.168.10.25/login/verify\n\nYou can also use our shortened verification link:\n\nhttps://bit.ly/account-verification\n\nFailure to verify your account may result in temporary account suspension.\n\nPlease confirm your account password and security information.\n\nRegards,\nMicrosoft Security Team"
+    },
+    "risk": {
+        "risk_score": 90,
+        "severity": "CRITICAL",
+        "verdict": "LIKELY PHISHING",
+        "indicators": [
+            "Sender and Reply-To addresses do not match",
+            "URL uses an IP address instead of a domain name",
+            "URL contains potentially suspicious keywords: login, verify",
+            "URL uses a known URL shortening service",
+            "URL contains potentially suspicious keywords: verification, account"
+        ]
+    },
+    "urls": [
+        {
+            "url": "https://192.168.10.25/login/verify",
+            "domain": "192.168.10.25",
+            "risk_score": 40,
+            "findings": [
+                "URL uses an IP address instead of a domain name",
+                "URL contains potentially suspicious keywords: login, verify"
+            ]
+        },
+        {
+            "url": "https://bit.ly/account-verification",
+            "domain": "bit.ly",
+            "risk_score": 30,
+            "findings": [
+                "URL uses a known URL shortening service",
+                "URL contains potentially suspicious keywords: verification, account"
+            ]
+        }
+    ],
+    "analysis_summary": {
+        "phishing": true,
+        "risk_score": 90,
+        "severity": "CRITICAL",
+        "verdict": "LIKELY PHISHING",
+        "url_count": 2,
+        "indicator_count": 5
+    }
+}

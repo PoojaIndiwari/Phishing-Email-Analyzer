@@ -1,0 +1,70 @@
+{
+    "report_id": "report_20260811_151443_615137",
+    "created_at": "2026-08-11T15:14:43.615189",
+    "data": {
+        "email": {
+            "from": "Ajitha Gangasara <ajgangasara123@gmail.com>",
+            "to": "poojagangodawila@gmail.com",
+            "subject": "Fwd: 15,000 USD game jam, live on Combos",
+            "date": "Tue, 11 Aug 2026 15:12:29 +0530",
+            "reply_to": "",
+            "body": "---------- Forwarded message ---------\nFrom: Combos <support@combos.converge.ai>\nDate: Tue, Aug 4, 2026 at 2:09 PM\nSubject: 15,000 USD game jam, live on Combos\nTo: <ajgangasara123@gmail.com>\n\n\nTwo weeks to build. The top 10 games go playable on the floor at gamescom\n2026.\n\nHi,\n\nWe're running a two-week game jam on Combos — the Gamescom Creator Challenge\n<https://combos.converge.ai/4gamescom>. It closes on 14 August, and the top\n10 games get set up playable on the floor at gamescom 2026 in Cologne.\n\nThe brief is one line: make a game that stops a stranger who wasn't going\nto stop. Thirty seconds to earn someone's attention in a loud hall. That's\nthe whole skill.\n\nBuild it in the browser, right on Combos. Any engine, any AI tool — we\ndon't mind how it got made, only whether it stops someone. There's no entry\nfee, you can submit up to four games, solo or as a team.\n\nThere are 13 awards in total, from a prize pool of 15,000 USD:\n• Grand prize — 8,000 USD, up to 2,000 USD toward flights, unlimited\ncredits, and a place at gamescom in person\n• Runner-up and third — 1,500 and 1,000 USD, each with a year of unlimited\ncredits\n• Most Viral and Special Categories — 10 further awards, 500 and 100 USD\neach\n• Every entrant — featured creator status and credits, whether or not you\nplace\n\nEntries close on 14 August, which leaves a little under two weeks of build\ntime. If you have questions about entering, write to\nsupport@combos.converge.ai.\nOpen the challenge page <https://combos.converge.ai/4gamescom>\n\nBest,\nCombos\nThe Converge AI team\n\n\nYou're receiving this because you have a Combos account.\nUnsubscribe <support@combos.converge.ai?subject=Unsubscribe>\n\nConverge AI, Singapore  ·  support@combos.converge.ai\n"
+        },
+        "risk": {
+            "risk_score": 0,
+            "severity": "INFO",
+            "verdict": "NO SIGNIFICANT PHISHING INDICATORS",
+            "indicators": []
+        },
+        "urls": [
+            {
+                "url": "https://combos.converge.ai/4gamescom>",
+                "domain": "combos.converge.ai",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://combos.converge.ai/4gamescom>",
+                "domain": "combos.converge.ai",
+                "risk_score": 0,
+                "findings": []
+            }
+        ]
+    },
+    "email": {
+        "from": "Ajitha Gangasara <ajgangasara123@gmail.com>",
+        "to": "poojagangodawila@gmail.com",
+        "subject": "Fwd: 15,000 USD game jam, live on Combos",
+        "date": "Tue, 11 Aug 2026 15:12:29 +0530",
+        "reply_to": "",
+        "body": "---------- Forwarded message ---------\nFrom: Combos <support@combos.converge.ai>\nDate: Tue, Aug 4, 2026 at 2:09 PM\nSubject: 15,000 USD game jam, live on Combos\nTo: <ajgangasara123@gmail.com>\n\n\nTwo weeks to build. The top 10 games go playable on the floor at gamescom\n2026.\n\nHi,\n\nWe're running a two-week game jam on Combos — the Gamescom Creator Challenge\n<https://combos.converge.ai/4gamescom>. It closes on 14 August, and the top\n10 games get set up playable on the floor at gamescom 2026 in Cologne.\n\nThe brief is one line: make a game that stops a stranger who wasn't going\nto stop. Thirty seconds to earn someone's attention in a loud hall. That's\nthe whole skill.\n\nBuild it in the browser, right on Combos. Any engine, any AI tool — we\ndon't mind how it got made, only whether it stops someone. There's no entry\nfee, you can submit up to four games, solo or as a team.\n\nThere are 13 awards in total, from a prize pool of 15,000 USD:\n• Grand prize — 8,000 USD, up to 2,000 USD toward flights, unlimited\ncredits, and a place at gamescom in person\n• Runner-up and third — 1,500 and 1,000 USD, each with a year of unlimited\ncredits\n• Most Viral and Special Categories — 10 further awards, 500 and 100 USD\neach\n• Every entrant — featured creator status and credits, whether or not you\nplace\n\nEntries close on 14 August, which leaves a little under two weeks of build\ntime. If you have questions about entering, write to\nsupport@combos.converge.ai.\nOpen the challenge page <https://combos.converge.ai/4gamescom>\n\nBest,\nCombos\nThe Converge AI team\n\n\nYou're receiving this because you have a Combos account.\nUnsubscribe <support@combos.converge.ai?subject=Unsubscribe>\n\nConverge AI, Singapore  ·  support@combos.converge.ai\n"
+    },
+    "risk": {
+        "risk_score": 0,
+        "severity": "INFO",
+        "verdict": "NO SIGNIFICANT PHISHING INDICATORS",
+        "indicators": []
+    },
+    "urls": [
+        {
+            "url": "https://combos.converge.ai/4gamescom>",
+            "domain": "combos.converge.ai",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://combos.converge.ai/4gamescom>",
+            "domain": "combos.converge.ai",
+            "risk_score": 0,
+            "findings": []
+        }
+    ],
+    "analysis_summary": {
+        "phishing": false,
+        "risk_score": 0,
+        "severity": "INFO",
+        "verdict": "NO SIGNIFICANT PHISHING INDICATORS",
+        "url_count": 2,
+        "indicator_count": 0
+    }
+}

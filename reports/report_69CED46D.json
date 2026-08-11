@@ -1,0 +1,47 @@
+{
+    "report_id": "69CED46D",
+    "generated_at": "2026-08-11T13:49:29",
+    "source_file": "test_email.eml",
+    "email": {
+        "from": "Microsoft Security <security@microsoft-security-alert.example>",
+        "to": "employee@example.com",
+        "subject": "Urgent Account Verification Required",
+        "date": "Tue, 11 Aug 2026 10:30:00 +0530",
+        "reply_to": "verify-account@support.example"
+    },
+    "urls": [
+        {
+            "url": "https://192.168.10.25/login/verify",
+            "domain": "192.168.10.25",
+            "risk_score": 40,
+            "findings": [
+                "URL uses an IP address instead of a domain name",
+                "URL contains potentially suspicious keywords: login, verify"
+            ]
+        },
+        {
+            "url": "https://bit.ly/account-verification",
+            "domain": "bit.ly",
+            "risk_score": 30,
+            "findings": [
+                "URL uses a known URL shortening service",
+                "URL contains potentially suspicious keywords: verification, account"
+            ]
+        }
+    ],
+    "risk": {
+        "risk_score": 90,
+        "severity": "CRITICAL",
+        "verdict": "LIKELY PHISHING",
+        "indicators": [
+            "Sender and Reply-To addresses do not match",
+            "URL uses an IP address instead of a domain name",
+            "URL contains potentially suspicious keywords: login, verify",
+            "URL uses a known URL shortening service",
+            "URL contains potentially suspicious keywords: verification, account"
+        ]
+    },
+    "report": {
+        "text_file": "report_69CED46D.txt"
+    }
+}

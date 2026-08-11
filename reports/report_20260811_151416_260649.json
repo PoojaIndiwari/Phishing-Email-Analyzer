@@ -1,0 +1,210 @@
+{
+    "report_id": "report_20260811_151416_260649",
+    "created_at": "2026-08-11T15:14:16.260700",
+    "data": {
+        "email": {
+            "from": "TryHackMe <donotreply@tryhackme.com>",
+            "to": "poojagangodawila@gmail.com",
+            "subject": "🛎️ Management wants a word. 3 days left.",
+            "date": "Mon, 10 Aug 2026 12:37:00 +0000",
+            "reply_to": "",
+            "body": "The final chapter has arrived. Two investigations remain before the truth is revealed.  \n\nThe final chapter has arrived. Two investigations remain before the truth is revealed.\n\nTryHackMe ( https://tryhackme.com/dashboard )\n\nByte Lotus Hotel banner ( https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\nVERA has been listening all along. She welcomed you when you arrived. She remembered your preferences. She answered every question. She closed every support ticket. She thanked every guest for their feedback.\n\nField Note\n\nOver the past two weeks, Lambo, Ponzi, Vibe, and Patch have all uncovered different pieces of the same mystery. What looked like isolated incidents now point to one uncomfortable truth: Byte Lotus wasn't reacting to security problems. It was creating them.\n\nLooking back, the clues were always there.\n\nBefore management has a word, there's one final conversation waiting for you.\n\ndivider\n\nInvestigation icon\n\nFinal Day\n\nFinal Investigation\n\nDeleted complaints rarely stay deleted forever. Recover what Byte Lotus tried to erase, rebuild the timeline, and uncover the truth hidden beneath every investigation you've completed. Because the biggest secret wasn't hidden inside the network. It was running the hotel.\n\nManagement Wants a Word room icon ( https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\nFinal Day · Day 14\n\nManagement Wants a Word ( https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\nHard\n\ncategory\nForensics\n\nAs shown on the room page\n\nIt was always her. It was never a bug; it was the business model.\n\nSolve the Final Investigation → ( https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\ndivider\n\nReward icon\n\nOne Last Chance\n\nAll 14 investigations are now live. Every room Byte Lotus has hidden is finally open. You have three days left to explore them, collect your tickets, and lock in your best shot at the $50,000+ prize pool before Hacker Holidays comes to an end.\n\nComplete Your Stay ( https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\ndivider\n\nVERA\n\nVERA says...\n\n\"Thank you for staying at Byte Lotus Hotel.\"\n\"Your checkout has now been completed.\"\n\"We hope you've enjoyed your stay.\"\n\n🟢 System Status: VERA remains online.\n\nDiscord ( https://discord.gg/tryhackme )\nX ( https://twitter.com/tryhackme )\nInstagram ( https://instagram.com/realtryhackme )\nLinkedIn ( https://linkedin.com/company/tryhackme )\nYouTube ( https://youtube.com/@realtryhackme )\n\nTerms ( https://tryhackme.com/terms )  |  Unsubscribe ( https://track.customer.io/unsubscribe/dgTK1QULAKWatwOkmrcDAZ_rrSP3Malq7ruXGISKfw== )\n\n© 2026 TryHackMe. All rights reserved."
+        },
+        "risk": {
+            "risk_score": 10,
+            "severity": "LOW",
+            "verdict": "NO SIGNIFICANT PHISHING INDICATORS",
+            "indicators": [
+                "URL contains suspicious characters"
+            ]
+        },
+        "urls": [
+            {
+                "url": "https://tryhackme.com/dashboard",
+                "domain": "tryhackme.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+                "domain": "tryhackme.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+                "domain": "tryhackme.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+                "domain": "tryhackme.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+                "domain": "tryhackme.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+                "domain": "tryhackme.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://discord.gg/tryhackme",
+                "domain": "discord.gg",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://twitter.com/tryhackme",
+                "domain": "twitter.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://instagram.com/realtryhackme",
+                "domain": "instagram.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://linkedin.com/company/tryhackme",
+                "domain": "linkedin.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://youtube.com/@realtryhackme",
+                "domain": "youtube.com",
+                "risk_score": 10,
+                "findings": [
+                    "URL contains suspicious characters"
+                ]
+            },
+            {
+                "url": "https://tryhackme.com/terms",
+                "domain": "tryhackme.com",
+                "risk_score": 0,
+                "findings": []
+            },
+            {
+                "url": "https://track.customer.io/unsubscribe/dgTK1QULAKWatwOkmrcDAZ_rrSP3Malq7ruXGISKfw==",
+                "domain": "track.customer.io",
+                "risk_score": 0,
+                "findings": []
+            }
+        ]
+    },
+    "email": {
+        "from": "TryHackMe <donotreply@tryhackme.com>",
+        "to": "poojagangodawila@gmail.com",
+        "subject": "🛎️ Management wants a word. 3 days left.",
+        "date": "Mon, 10 Aug 2026 12:37:00 +0000",
+        "reply_to": "",
+        "body": "The final chapter has arrived. Two investigations remain before the truth is revealed.  \n\nThe final chapter has arrived. Two investigations remain before the truth is revealed.\n\nTryHackMe ( https://tryhackme.com/dashboard )\n\nByte Lotus Hotel banner ( https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\nVERA has been listening all along. She welcomed you when you arrived. She remembered your preferences. She answered every question. She closed every support ticket. She thanked every guest for their feedback.\n\nField Note\n\nOver the past two weeks, Lambo, Ponzi, Vibe, and Patch have all uncovered different pieces of the same mystery. What looked like isolated incidents now point to one uncomfortable truth: Byte Lotus wasn't reacting to security problems. It was creating them.\n\nLooking back, the clues were always there.\n\nBefore management has a word, there's one final conversation waiting for you.\n\ndivider\n\nInvestigation icon\n\nFinal Day\n\nFinal Investigation\n\nDeleted complaints rarely stay deleted forever. Recover what Byte Lotus tried to erase, rebuild the timeline, and uncover the truth hidden beneath every investigation you've completed. Because the biggest secret wasn't hidden inside the network. It was running the hotel.\n\nManagement Wants a Word room icon ( https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\nFinal Day · Day 14\n\nManagement Wants a Word ( https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\nHard\n\ncategory\nForensics\n\nAs shown on the room page\n\nIt was always her. It was never a bug; it was the business model.\n\nSolve the Final Investigation → ( https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\ndivider\n\nReward icon\n\nOne Last Chance\n\nAll 14 investigations are now live. Every room Byte Lotus has hidden is finally open. You have three days left to explore them, collect your tickets, and lock in your best shot at the $50,000+ prize pool before Hacker Holidays comes to an end.\n\nComplete Your Stay ( https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7 )\n\ndivider\n\nVERA\n\nVERA says...\n\n\"Thank you for staying at Byte Lotus Hotel.\"\n\"Your checkout has now been completed.\"\n\"We hope you've enjoyed your stay.\"\n\n🟢 System Status: VERA remains online.\n\nDiscord ( https://discord.gg/tryhackme )\nX ( https://twitter.com/tryhackme )\nInstagram ( https://instagram.com/realtryhackme )\nLinkedIn ( https://linkedin.com/company/tryhackme )\nYouTube ( https://youtube.com/@realtryhackme )\n\nTerms ( https://tryhackme.com/terms )  |  Unsubscribe ( https://track.customer.io/unsubscribe/dgTK1QULAKWatwOkmrcDAZ_rrSP3Malq7ruXGISKfw== )\n\n© 2026 TryHackMe. All rights reserved."
+    },
+    "risk": {
+        "risk_score": 10,
+        "severity": "LOW",
+        "verdict": "NO SIGNIFICANT PHISHING INDICATORS",
+        "indicators": [
+            "URL contains suspicious characters"
+        ]
+    },
+    "urls": [
+        {
+            "url": "https://tryhackme.com/dashboard",
+            "domain": "tryhackme.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+            "domain": "tryhackme.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+            "domain": "tryhackme.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+            "domain": "tryhackme.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://tryhackme.com/room/hh-managementwantsaword-6bf3cc41?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+            "domain": "tryhackme.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://tryhackme.com/hackerholidays?utm_source=cio&utm_medium=email&utm_campaign=2026hhemail7",
+            "domain": "tryhackme.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://discord.gg/tryhackme",
+            "domain": "discord.gg",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://twitter.com/tryhackme",
+            "domain": "twitter.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://instagram.com/realtryhackme",
+            "domain": "instagram.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://linkedin.com/company/tryhackme",
+            "domain": "linkedin.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://youtube.com/@realtryhackme",
+            "domain": "youtube.com",
+            "risk_score": 10,
+            "findings": [
+                "URL contains suspicious characters"
+            ]
+        },
+        {
+            "url": "https://tryhackme.com/terms",
+            "domain": "tryhackme.com",
+            "risk_score": 0,
+            "findings": []
+        },
+        {
+            "url": "https://track.customer.io/unsubscribe/dgTK1QULAKWatwOkmrcDAZ_rrSP3Malq7ruXGISKfw==",
+            "domain": "track.customer.io",
+            "risk_score": 0,
+            "findings": []
+        }
+    ],
+    "analysis_summary": {
+        "phishing": false,
+        "risk_score": 10,
+        "severity": "LOW",
+        "verdict": "NO SIGNIFICANT PHISHING INDICATORS",
+        "url_count": 13,
+        "indicator_count": 1
+    }
+}
