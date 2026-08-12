@@ -2,11 +2,11 @@
 
 **Phishing Email Analyzer** is a cybersecurity project built with **Python and Flask** to help identify whether an email may be a phishing attempt.
 
-The tool allows a user to upload an `.eml` email file and automatically checks it for suspicious signs such as unusual sender information, misleading links, IP-based URLs, shortened URLs, urgent messages, and requests for account or credential information.
+The tool allows a user to upload an `.eml` email file and automatically checks it for suspicious signs such as unusual sender information, misleading links, IP-based URLs, shortened URLs, urgent messages and requests for account or credential information.
 
 After analyzing the email, the system provides a **risk score, severity level, and clear explanation of the suspicious indicators found**. A simple Flask web dashboard is included to make the analysis and results easy to review.
 
-This project was developed to demonstrate a practical **SOC-style email investigation and phishing detection workflow**.
+This project was developed to demonstrate a practical **SOC style email investigation and phishing detection workflow**.
 
 ## What Does It Check?
 
@@ -70,11 +70,11 @@ The dashboard displays:
 If an email contains an urgent account-verification message with a shortened link and a suspicious IP-based URL, the analyzer may identify several warning signs:
 
 ```text
-[!] Sender and Reply-To addresses do not match
-[!] IP-based URL detected
-[!] URL shortener detected
-[!] Account verification language detected
-[!] Urgency detected
+Sender and Reply-To addresses do not match
+IP-based URL detected
+URL shortener detected
+Account verification language detected
+Urgency detected
 ```
 
 The system combines these indicators to determine the overall risk of the email.
