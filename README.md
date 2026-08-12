@@ -1,4 +1,4 @@
-# 🛡️ Phishing Email Analyzer  [ PHISGUARD ]
+# 🛡️ Phishing Email Analyzer  [ PHISHGUARD ]
 
 **Phishing Email Analyzer** is a cybersecurity project built with **Python and Flask** to help identify whether an email may be a phishing attempt.
 
