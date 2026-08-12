@@ -76,6 +76,7 @@ URL shortener detected
 Account verification language detected
 Urgency detected
 ```
+* 📬 **Spam Identification** — The analyzer can identify emails that show spam characteristics and classify them as **SPAM** when appropriate insted of just saying not a phishing mail only.
 
 The system combines these indicators to determine the overall risk of the email.
 
